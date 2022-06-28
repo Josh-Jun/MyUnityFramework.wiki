@@ -3,13 +3,13 @@ GoRoot脚本包含Window的2D和3D对象和方法
 
 ```
 //Canvas组件
-public Canvas UICanvas { get { return canvasObject.GetComponent<Canvas>(); } private set { } }
+public Canvas UICanvas { get { return; } private set { } }
 //Canvas根RectTransform
-public RectTransform UIRectTransform { get { return canvasObject.GetComponent<RectTransform>(); } private set { } }
+public RectTransform UIRectTransform { get { return; } private set { } }
 //CanvasScaler组件
-public CanvasScaler UICanvasScaler { get { return canvasObject.GetComponent<CanvasScaler>(); } private set { } }
+public CanvasScaler UICanvasScaler { get { return; } private set { } }
 //GraphicRaycaster组件
-public GraphicRaycaster UIGraphicRaycaster { get { return canvasObject.GetComponent<GraphicRaycaster>(); } private set { } }
+public GraphicRaycaster UIGraphicRaycaster { get { return; } private set { } }
 //3D对象根对象
 public Transform GoTransform { get { return transform; } private set { } }
 //初始化3D UGUI
