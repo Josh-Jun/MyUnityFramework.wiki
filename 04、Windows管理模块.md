@@ -10,8 +10,10 @@ public RectTransform UIRectTransform { get { return; } private set { } }
 public CanvasScaler UICanvasScaler { get { return; } private set { } }
 //GraphicRaycaster组件
 public GraphicRaycaster UIGraphicRaycaster { get { return; } private set { } }
-//3D对象根对象
-public Transform GoTransform { get { return; } private set { } }
+//3D对象根对象(全局)
+public Transform GlobalGoRoot{ get { return; } private set { } }
+//3D对象根对象(临时)
+public Transform TempGoRoot{ get { return; } private set { } }
 //初始化3D UGUI
 public void Init3DUIRoot(Camera camera3d = null){ ··· }
 //重置3DUI位置角度
