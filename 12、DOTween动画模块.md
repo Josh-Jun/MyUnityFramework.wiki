@@ -6,7 +6,7 @@
 
 [http://www.sikiedu.com/course/328/tasks](http://www.sikiedu.com/course/328/tasks)
 
-**3、Dotween动画Ease类型Demo工具：Tools=>My ToolsWindow=>Dotween Easing Demo**
+**3、Dotween动画Ease类型演示工具：Tools=>My ToolsWindow=>Dotween Easing Demo**
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0525/215237_df312dad_1472230.png "微信截图_20220524174746.png")
 
