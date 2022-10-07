@@ -45,48 +45,14 @@ public void PlayVideo(RawImage rawImage, VideoClip clip, Action cb = null, int w
 public void GetVideoFrameTexture(VideoClip clip, long frameId, Action<Texture2D> action){ ··· }
 ```
 
- **4、AVPro视频管理类(AVProManager)** 
-
-```
-//媒体播放器
-public MediaPlayer MediaPlayer { get; private set { } }
-//是否播放
-public bool IsPlaying;
-//是否播放完
-public bool IsFinished;
-//是否可请求
-public bool IsSeeking;
-//是否可播放
-public bool CanPlay
-//打开媒体
-public bool OpenMedia(MediaPath path, bool autoPlay = true){ ··· }
-public bool OpenMedia(MediaPathType pathType, string path, bool autoPlay = true){ ··· }
-public bool OpenMedia(MediaReference mediaReference, bool autoPlay = true){ ··· }
-public bool OpenMedia(bool autoPlay = true){ ··· }
-//视频播放事件，开始，结束
-public void AddMediaPlayerEvent(MediaPlayerEvent.EventType eventID, UnityAction trackedEvent){ ··· }
-//播放
-public void Play(){ ··· }
-//暂停
-public void Pause(){ ··· }
-//设置进度
-public void SeekRelative(float deltaTime){ ··· }
-//设置静音
-public void MuteAudio(bool mute){ ··· }
-//设置音量
-public void ChangeAudioVolume(float _audioVolume){ ··· }
-//设置循环
-public void SetLooping(bool islooping){ ··· }
-```
-
- **5、配置表管理类(TableManager)** 
+ **4、配置表管理类(TableManager)** 
 
 ```
 //获取配置表数据，返回泛型对象
 public T GetTable<T>(string tableName) where T : class{ ··· }
 ```
 
- **6、AB包管理类(AssetBundleManager)** 
+ **5、AB包管理类(AssetBundleManager)** 
 
 ```
 //设置键值对，用来获取包名
@@ -103,11 +69,11 @@ public UnityEngine.Object LoadAsset(string sceneName, string folderName, string 
 public void UnloadCacheAssetBundles(){ ··· }
 ```
 
- **7、Xlua热更新** 
+ **6、Xlua热更新** 
 
 [https://github.com/Tencent/xLua](https://github.com/Tencent/xLua)
 
- **8、平台管理类(PlatformManager)** 
+ **7、平台管理类(PlatformManager)** 
 
 Android
 iOS
@@ -137,7 +103,7 @@ public abstract string GetAppData(string key){ ··· }
 public abstract void QuitUnityPlayer(bool isStay = false){ ··· }
 ```
 
-**9、网络管理类(NetcomManager)** 
+**8、网络管理类(NetcomManager)** 
 
 NetcomManager类是通过Partial关键字定义的，也就意味着这个类可以通过多个文件编写，解决了协同开发避免冲突的问题，下面的Socket通信就是其中一个文件，下面单独做了详细介绍。
 
@@ -163,7 +129,7 @@ public UnityWebRequester Uwr;
 ```
 
 
-**10、Socket通信(TCP\UDP)** 
+**9、Socket通信(TCP\UDP)** 
 
 具体功能怎么实现就不详细介绍了，网上一堆介绍。接收消息后用消息分发系统注册消息后接收消息
 
