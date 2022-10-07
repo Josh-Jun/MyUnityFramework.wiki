@@ -69,11 +69,7 @@ public UnityEngine.Object LoadAsset(string sceneName, string folderName, string 
 public void UnloadCacheAssetBundles(){ ··· }
 ```
 
- **6、Xlua热更新** 
-
-[https://github.com/Tencent/xLua](https://github.com/Tencent/xLua)
-
- **7、平台管理类(PlatformManager)** 
+ **6、平台管理类(PlatformManager)** 
 
 Android
 iOS
@@ -103,7 +99,7 @@ public abstract string GetAppData(string key){ ··· }
 public abstract void QuitUnityPlayer(bool isStay = false){ ··· }
 ```
 
-**8、网络管理类(NetcomManager)** 
+**7、网络管理类(NetcomManager)** 
 
 NetcomManager类是通过Partial关键字定义的，也就意味着这个类可以通过多个文件编写，解决了协同开发避免冲突的问题，下面的Socket通信就是其中一个文件，下面单独做了详细介绍。
 
@@ -129,7 +125,7 @@ public UnityWebRequester Uwr;
 ```
 
 
-**9、Socket通信(TCP\UDP)** 
+**8、Socket通信(TCP\UDP)** 
 
 具体功能怎么实现就不详细介绍了，网上一堆介绍。接收消息后用消息分发系统注册消息后接收消息
 
