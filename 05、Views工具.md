@@ -1,5 +1,5 @@
  **1、GoRoot脚本** 
-GoRoot脚本包含Window的2D和3D对象和方法
+GoRoot脚本包含View的2D和3D对象和方法
 
 ```
 //Canvas组件
