@@ -17,17 +17,15 @@ public Transform TempGoRoot{ get { return; } private set { } }
 //初始化3D UGUI
 public void Init3DUIRoot(Camera camera3d = null){ ··· }
 //重置3DUI位置角度
-public void Reset3DUIRoot(float dis, Camera camera3d = null){ ··· }
+public void Reset3DUIRoot(float dis = 5f, float hight = 1f, Camera camera3d = null){ ··· }
 //UGUI坐标
 public Vector2 ScreenPointInRectangle(Vector2 mousePosition){ ··· }
 //判断是否点中UGUI layer表示第几层UGUI
 public bool CheckUIRaycastObjects(int layer = 0){ ··· }
-//添加空的UI子物体(Image,RawImage,Text)
-public T AddChild<T>(GameObject parent) where T : Component{ ··· }
-//添加空的UI子物体(Image,RawImage,Text) 返回GameObject
-public GameObject AddChild(GameObject prefab, GameObject parent){ ··· }
-//添加空的UI子物体(Image,RawImage,Text) 返回GameObject
-public GameObject AddChild(GameObject prefab, RectTransform parent){ ··· }
+//添加View
+public void AddView<T>(ViewBase view){ ··· }
+//获取View
+public T GetView<T>() where T : class{ ··· }
 //获取节点对象
 public Transform TryGetEmptyNode(string name){ ··· }
 ```
